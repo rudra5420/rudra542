@@ -52,38 +52,38 @@
 
 ### ⚡ THE CHRONICLE
 
-**Saturday, Nov 28 2026 · Day 332 of 365**
+**Sunday, Nov 29 2026 · Day 333 of 365**
 
 ---
 
 📅 **Year in Progress**
 
-`████████████████████████░░` **91.0%** — *33 days remaining*
+`████████████████████████░░` **91.2%** — *32 days remaining*
 
 ---
 
-🌌 **Constellation #332**
+🌌 **Constellation #333**
 
 ```
-       ★                 ✺       ★     ✺      
-              ∗     ✦       ∗     ✦           
-   ✸             ✧ ✧             ✸            
-                · ⋆           ⋆               
+   ✺       ✺     ★             ★              
+✦       ∗                                 ✦   
+   ✸                             ✧     ✧      
+                  ⋆           ·             · 
 ```
 
 ---
 
-🎨 **Color of the Day · `#34EB7A` · Emerald**
+🎨 **Color of the Day · `#972CD1` · Violet**
 
-[![color swatch](https://img.shields.io/badge/Emerald-34EB7A?style=for-the-badge&color=34EB7A&labelColor=34EB7A)](https://www.color-hex.com/color/34EB7A)
+[![color swatch](https://img.shields.io/badge/Violet-972CD1?style=for-the-badge&color=972CD1&labelColor=972CD1)](https://www.color-hex.com/color/972CD1)
 
 ---
 
 💬 **Daily Wisdom**
 
-*"Always code as if the person who ends up maintaining your code will be a violent psychopath who knows where you live."*
+*"Talk is cheap. Show me the code."*
 
-— **John F. Woods**
+— **Linus Torvalds**
 
 ---
 
@@ -106,38 +106,38 @@
 
 ### ⚡ THE CHRONICLE
 
-**Saturday, Nov 28 2026 · Day 332 of 365**
+**Sunday, Nov 29 2026 · Day 333 of 365**
 
 ---
 
 📅 **Year in Progress**
 
-`████████████████████████░░` **91.0%** — *33 days remaining*
+`████████████████████████░░` **91.2%** — *32 days remaining*
 
 ---
 
-🌌 **Constellation #332**
+🌌 **Constellation #333**
 
 ```
-       ★                 ✺       ★     ✺      
-              ∗     ✦       ∗     ✦           
-   ✸             ✧ ✧             ✸            
-                · ⋆           ⋆               
+   ✺       ✺     ★             ★              
+✦       ∗                                 ✦   
+   ✸                             ✧     ✧      
+                  ⋆           ·             · 
 ```
 
 ---
 
-🎨 **Color of the Day · `#34EB7A` · Emerald**
+🎨 **Color of the Day · `#972CD1` · Violet**
 
-[![color swatch](https://img.shields.io/badge/Emerald-34EB7A?style=for-the-badge&color=34EB7A&labelColor=34EB7A)](https://www.color-hex.com/color/34EB7A)
+[![color swatch](https://img.shields.io/badge/Violet-972CD1?style=for-the-badge&color=972CD1&labelColor=972CD1)](https://www.color-hex.com/color/972CD1)
 
 ---
 
 💬 **Daily Wisdom**
 
-*"Always code as if the person who ends up maintaining your code will be a violent psychopath who knows where you live."*
+*"Talk is cheap. Show me the code."*
 
-— **John F. Woods**
+— **Linus Torvalds**
 
 ---
 
