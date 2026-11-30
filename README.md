@@ -52,44 +52,44 @@
 
 ### ⚡ THE CHRONICLE
 
-**Sunday, Nov 29 2026 · Day 333 of 365**
+**Monday, Nov 30 2026 · Day 334 of 365**
 
 ---
 
 📅 **Year in Progress**
 
-`████████████████████████░░` **91.2%** — *32 days remaining*
+`████████████████████████░░` **91.5%** — *31 days remaining*
 
 ---
 
-🌌 **Constellation #333**
+🌌 **Constellation #334**
 
 ```
-   ✺       ✺     ★             ★              
-✦       ∗                                 ✦   
-   ✸                             ✧     ✧      
-                  ⋆           ·             · 
+                 ★     ★         ✺           ✺
+        ∗ ✦     ∗                           ✦ 
+   ✧                         ✧         ✸      
+    ·     ⋆   · ·               ⋆             
 ```
 
 ---
 
-🎨 **Color of the Day · `#972CD1` · Violet**
+🎨 **Color of the Day · `#9EC91C` · Chartreuse**
 
-[![color swatch](https://img.shields.io/badge/Violet-972CD1?style=for-the-badge&color=972CD1&labelColor=972CD1)](https://www.color-hex.com/color/972CD1)
+[![color swatch](https://img.shields.io/badge/Chartreuse-9EC91C?style=for-the-badge&color=9EC91C&labelColor=9EC91C)](https://www.color-hex.com/color/9EC91C)
 
 ---
 
 💬 **Daily Wisdom**
 
-*"Talk is cheap. Show me the code."*
+*"Software is a great combination of artistry and engineering."*
 
-— **Linus Torvalds**
+— **Bill Gates**
 
 ---
 
-💡 **Tip of the Week · Week 48**
+💡 **Tip of the Week · Week 49**
 
-**Health Checks** — Readiness and liveness probes are mandatory in production. Without them, load balancers happily route requests to starting or crashed instances.
+**Know Your DNS** — TTL, record types (A, CNAME, MX, TXT, SRV), propagation delays. DNS is implicated in a surprising percentage of production incidents.
 
 ---
 
@@ -106,44 +106,44 @@
 
 ### ⚡ THE CHRONICLE
 
-**Sunday, Nov 29 2026 · Day 333 of 365**
+**Monday, Nov 30 2026 · Day 334 of 365**
 
 ---
 
 📅 **Year in Progress**
 
-`████████████████████████░░` **91.2%** — *32 days remaining*
+`████████████████████████░░` **91.5%** — *31 days remaining*
 
 ---
 
-🌌 **Constellation #333**
+🌌 **Constellation #334**
 
 ```
-   ✺       ✺     ★             ★              
-✦       ∗                                 ✦   
-   ✸                             ✧     ✧      
-                  ⋆           ·             · 
+                 ★     ★         ✺           ✺
+        ∗ ✦     ∗                           ✦ 
+   ✧                         ✧         ✸      
+    ·     ⋆   · ·               ⋆             
 ```
 
 ---
 
-🎨 **Color of the Day · `#972CD1` · Violet**
+🎨 **Color of the Day · `#9EC91C` · Chartreuse**
 
-[![color swatch](https://img.shields.io/badge/Violet-972CD1?style=for-the-badge&color=972CD1&labelColor=972CD1)](https://www.color-hex.com/color/972CD1)
+[![color swatch](https://img.shields.io/badge/Chartreuse-9EC91C?style=for-the-badge&color=9EC91C&labelColor=9EC91C)](https://www.color-hex.com/color/9EC91C)
 
 ---
 
 💬 **Daily Wisdom**
 
-*"Talk is cheap. Show me the code."*
+*"Software is a great combination of artistry and engineering."*
 
-— **Linus Torvalds**
+— **Bill Gates**
 
 ---
 
-💡 **Tip of the Week · Week 48**
+💡 **Tip of the Week · Week 49**
 
-**Health Checks** — Readiness and liveness probes are mandatory in production. Without them, load balancers happily route requests to starting or crashed instances.
+**Know Your DNS** — TTL, record types (A, CNAME, MX, TXT, SRV), propagation delays. DNS is implicated in a surprising percentage of production incidents.
 
 ---
 
