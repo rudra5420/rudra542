@@ -52,38 +52,38 @@
 
 ### ⚡ THE CHRONICLE
 
-**Monday, Nov 30 2026 · Day 334 of 365**
+**Tuesday, Dec 1 2026 · Day 335 of 365**
 
 ---
 
 📅 **Year in Progress**
 
-`████████████████████████░░` **91.5%** — *31 days remaining*
+`████████████████████████░░` **91.8%** — *30 days remaining*
 
 ---
 
-🌌 **Constellation #334**
+🌌 **Constellation #335**
 
 ```
-                 ★     ★         ✺           ✺
-        ∗ ✦     ∗                           ✦ 
-   ✧                         ✧         ✸      
-    ·     ⋆   · ·               ⋆             
+         ★         ★         ✺     ✺          
+∗             ✦                     ✦   ∗     
+       ✧                       ✸     ✸ ✧      
+  ⋆               ⋆     · ⋆                   
 ```
 
 ---
 
-🎨 **Color of the Day · `#9EC91C` · Chartreuse**
+🎨 **Color of the Day · `#BF403B` · Crimson**
 
-[![color swatch](https://img.shields.io/badge/Chartreuse-9EC91C?style=for-the-badge&color=9EC91C&labelColor=9EC91C)](https://www.color-hex.com/color/9EC91C)
+[![color swatch](https://img.shields.io/badge/Crimson-BF403B?style=for-the-badge&color=BF403B&labelColor=BF403B)](https://www.color-hex.com/color/BF403B)
 
 ---
 
 💬 **Daily Wisdom**
 
-*"Software is a great combination of artistry and engineering."*
+*"Computers are good at following instructions, but not at reading your mind."*
 
-— **Bill Gates**
+— **Donald Knuth**
 
 ---
 
@@ -106,38 +106,38 @@
 
 ### ⚡ THE CHRONICLE
 
-**Monday, Nov 30 2026 · Day 334 of 365**
+**Tuesday, Dec 1 2026 · Day 335 of 365**
 
 ---
 
 📅 **Year in Progress**
 
-`████████████████████████░░` **91.5%** — *31 days remaining*
+`████████████████████████░░` **91.8%** — *30 days remaining*
 
 ---
 
-🌌 **Constellation #334**
+🌌 **Constellation #335**
 
 ```
-                 ★     ★         ✺           ✺
-        ∗ ✦     ∗                           ✦ 
-   ✧                         ✧         ✸      
-    ·     ⋆   · ·               ⋆             
+         ★         ★         ✺     ✺          
+∗             ✦                     ✦   ∗     
+       ✧                       ✸     ✸ ✧      
+  ⋆               ⋆     · ⋆                   
 ```
 
 ---
 
-🎨 **Color of the Day · `#9EC91C` · Chartreuse**
+🎨 **Color of the Day · `#BF403B` · Crimson**
 
-[![color swatch](https://img.shields.io/badge/Chartreuse-9EC91C?style=for-the-badge&color=9EC91C&labelColor=9EC91C)](https://www.color-hex.com/color/9EC91C)
+[![color swatch](https://img.shields.io/badge/Crimson-BF403B?style=for-the-badge&color=BF403B&labelColor=BF403B)](https://www.color-hex.com/color/BF403B)
 
 ---
 
 💬 **Daily Wisdom**
 
-*"Software is a great combination of artistry and engineering."*
+*"Computers are good at following instructions, but not at reading your mind."*
 
-— **Bill Gates**
+— **Donald Knuth**
 
 ---
 
