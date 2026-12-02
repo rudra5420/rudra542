@@ -52,38 +52,38 @@
 
 ### ⚡ THE CHRONICLE
 
-**Tuesday, Dec 1 2026 · Day 335 of 365**
+**Wednesday, Dec 2 2026 · Day 336 of 365**
 
 ---
 
 📅 **Year in Progress**
 
-`████████████████████████░░` **91.8%** — *30 days remaining*
+`████████████████████████░░` **92.1%** — *29 days remaining*
 
 ---
 
-🌌 **Constellation #335**
+🌌 **Constellation #336**
 
 ```
-         ★         ★         ✺     ✺          
-∗             ✦                     ✦   ∗     
-       ✧                       ✸     ✸ ✧      
-  ⋆               ⋆     · ⋆                   
+             ★     ✺             ★            
+          ∗               ∗                   
+ ✸                           ✸ ✧             ✧
+  ·       ⋆           ·                       
 ```
 
 ---
 
-🎨 **Color of the Day · `#BF403B` · Crimson**
+🎨 **Color of the Day · `#C2198F` · Magenta**
 
-[![color swatch](https://img.shields.io/badge/Crimson-BF403B?style=for-the-badge&color=BF403B&labelColor=BF403B)](https://www.color-hex.com/color/BF403B)
+[![color swatch](https://img.shields.io/badge/Magenta-C2198F?style=for-the-badge&color=C2198F&labelColor=C2198F)](https://www.color-hex.com/color/C2198F)
 
 ---
 
 💬 **Daily Wisdom**
 
-*"Computers are good at following instructions, but not at reading your mind."*
+*"Controlling complexity is the essence of computer programming."*
 
-— **Donald Knuth**
+— **Brian W. Kernighan**
 
 ---
 
@@ -106,38 +106,38 @@
 
 ### ⚡ THE CHRONICLE
 
-**Tuesday, Dec 1 2026 · Day 335 of 365**
+**Wednesday, Dec 2 2026 · Day 336 of 365**
 
 ---
 
 📅 **Year in Progress**
 
-`████████████████████████░░` **91.8%** — *30 days remaining*
+`████████████████████████░░` **92.1%** — *29 days remaining*
 
 ---
 
-🌌 **Constellation #335**
+🌌 **Constellation #336**
 
 ```
-         ★         ★         ✺     ✺          
-∗             ✦                     ✦   ∗     
-       ✧                       ✸     ✸ ✧      
-  ⋆               ⋆     · ⋆                   
+             ★     ✺             ★            
+          ∗               ∗                   
+ ✸                           ✸ ✧             ✧
+  ·       ⋆           ·                       
 ```
 
 ---
 
-🎨 **Color of the Day · `#BF403B` · Crimson**
+🎨 **Color of the Day · `#C2198F` · Magenta**
 
-[![color swatch](https://img.shields.io/badge/Crimson-BF403B?style=for-the-badge&color=BF403B&labelColor=BF403B)](https://www.color-hex.com/color/BF403B)
+[![color swatch](https://img.shields.io/badge/Magenta-C2198F?style=for-the-badge&color=C2198F&labelColor=C2198F)](https://www.color-hex.com/color/C2198F)
 
 ---
 
 💬 **Daily Wisdom**
 
-*"Computers are good at following instructions, but not at reading your mind."*
+*"Controlling complexity is the essence of computer programming."*
 
-— **Donald Knuth**
+— **Brian W. Kernighan**
 
 ---
 
