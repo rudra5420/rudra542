@@ -52,38 +52,38 @@
 
 ### ⚡ THE CHRONICLE
 
-**Wednesday, Dec 2 2026 · Day 336 of 365**
+**Friday, Dec 4 2026 · Day 338 of 365**
 
 ---
 
 📅 **Year in Progress**
 
-`████████████████████████░░` **92.1%** — *29 days remaining*
+`████████████████████████░░` **92.6%** — *27 days remaining*
 
 ---
 
-🌌 **Constellation #336**
+🌌 **Constellation #338**
 
 ```
-             ★     ✺             ★            
-          ∗               ∗                   
- ✸                           ✸ ✧             ✧
-  ·       ⋆           ·                       
+                       ✺                   ★  
+✦             ∗         ✦                     
+             ✧       ✧       ✸                
+                      ·               ⋆   ·   
 ```
 
 ---
 
-🎨 **Color of the Day · `#C2198F` · Magenta**
+🎨 **Color of the Day · `#12C946` · Emerald**
 
-[![color swatch](https://img.shields.io/badge/Magenta-C2198F?style=for-the-badge&color=C2198F&labelColor=C2198F)](https://www.color-hex.com/color/C2198F)
+[![color swatch](https://img.shields.io/badge/Emerald-12C946?style=for-the-badge&color=12C946&labelColor=12C946)](https://www.color-hex.com/color/12C946)
 
 ---
 
 💬 **Daily Wisdom**
 
-*"Controlling complexity is the essence of computer programming."*
+*"The best programmers are not marginally better than merely good ones. They are an order of magnitude better."*
 
-— **Brian W. Kernighan**
+— **Randall E. Stross**
 
 ---
 
@@ -106,38 +106,38 @@
 
 ### ⚡ THE CHRONICLE
 
-**Wednesday, Dec 2 2026 · Day 336 of 365**
+**Friday, Dec 4 2026 · Day 338 of 365**
 
 ---
 
 📅 **Year in Progress**
 
-`████████████████████████░░` **92.1%** — *29 days remaining*
+`████████████████████████░░` **92.6%** — *27 days remaining*
 
 ---
 
-🌌 **Constellation #336**
+🌌 **Constellation #338**
 
 ```
-             ★     ✺             ★            
-          ∗               ∗                   
- ✸                           ✸ ✧             ✧
-  ·       ⋆           ·                       
+                       ✺                   ★  
+✦             ∗         ✦                     
+             ✧       ✧       ✸                
+                      ·               ⋆   ·   
 ```
 
 ---
 
-🎨 **Color of the Day · `#C2198F` · Magenta**
+🎨 **Color of the Day · `#12C946` · Emerald**
 
-[![color swatch](https://img.shields.io/badge/Magenta-C2198F?style=for-the-badge&color=C2198F&labelColor=C2198F)](https://www.color-hex.com/color/C2198F)
+[![color swatch](https://img.shields.io/badge/Emerald-12C946?style=for-the-badge&color=12C946&labelColor=12C946)](https://www.color-hex.com/color/12C946)
 
 ---
 
 💬 **Daily Wisdom**
 
-*"Controlling complexity is the essence of computer programming."*
+*"The best programmers are not marginally better than merely good ones. They are an order of magnitude better."*
 
-— **Brian W. Kernighan**
+— **Randall E. Stross**
 
 ---
 
