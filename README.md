@@ -52,38 +52,38 @@
 
 ### ⚡ THE CHRONICLE
 
-**Friday, Dec 4 2026 · Day 338 of 365**
+**Saturday, Dec 5 2026 · Day 339 of 365**
 
 ---
 
 📅 **Year in Progress**
 
-`████████████████████████░░` **92.6%** — *27 days remaining*
+`████████████████████████░░` **92.9%** — *26 days remaining*
 
 ---
 
-🌌 **Constellation #338**
+🌌 **Constellation #339**
 
 ```
-                       ✺                   ★  
-✦             ∗         ✦                     
-             ✧       ✧       ✸                
-                      ·               ⋆   ·   
+ ★   ✺                         ★ ✺            
+                      ∗     ✦ ∗               
+   ✧         ✸                             ✧  
+            ⋆   ⋆                     ·     · 
 ```
 
 ---
 
-🎨 **Color of the Day · `#12C946` · Emerald**
+🎨 **Color of the Day · `#50E68E` · Emerald**
 
-[![color swatch](https://img.shields.io/badge/Emerald-12C946?style=for-the-badge&color=12C946&labelColor=12C946)](https://www.color-hex.com/color/12C946)
+[![color swatch](https://img.shields.io/badge/Emerald-50E68E?style=for-the-badge&color=50E68E&labelColor=50E68E)](https://www.color-hex.com/color/50E68E)
 
 ---
 
 💬 **Daily Wisdom**
 
-*"The best programmers are not marginally better than merely good ones. They are an order of magnitude better."*
+*"Debugging is twice as hard as writing the code in the first place. Therefore, if you write the code as cleverly as possible, you are, by definition, not smart enough to debug it."*
 
-— **Randall E. Stross**
+— **Brian W. Kernighan**
 
 ---
 
@@ -106,38 +106,38 @@
 
 ### ⚡ THE CHRONICLE
 
-**Friday, Dec 4 2026 · Day 338 of 365**
+**Saturday, Dec 5 2026 · Day 339 of 365**
 
 ---
 
 📅 **Year in Progress**
 
-`████████████████████████░░` **92.6%** — *27 days remaining*
+`████████████████████████░░` **92.9%** — *26 days remaining*
 
 ---
 
-🌌 **Constellation #338**
+🌌 **Constellation #339**
 
 ```
-                       ✺                   ★  
-✦             ∗         ✦                     
-             ✧       ✧       ✸                
-                      ·               ⋆   ·   
+ ★   ✺                         ★ ✺            
+                      ∗     ✦ ∗               
+   ✧         ✸                             ✧  
+            ⋆   ⋆                     ·     · 
 ```
 
 ---
 
-🎨 **Color of the Day · `#12C946` · Emerald**
+🎨 **Color of the Day · `#50E68E` · Emerald**
 
-[![color swatch](https://img.shields.io/badge/Emerald-12C946?style=for-the-badge&color=12C946&labelColor=12C946)](https://www.color-hex.com/color/12C946)
+[![color swatch](https://img.shields.io/badge/Emerald-50E68E?style=for-the-badge&color=50E68E&labelColor=50E68E)](https://www.color-hex.com/color/50E68E)
 
 ---
 
 💬 **Daily Wisdom**
 
-*"The best programmers are not marginally better than merely good ones. They are an order of magnitude better."*
+*"Debugging is twice as hard as writing the code in the first place. Therefore, if you write the code as cleverly as possible, you are, by definition, not smart enough to debug it."*
 
-— **Randall E. Stross**
+— **Brian W. Kernighan**
 
 ---
 
