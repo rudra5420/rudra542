@@ -52,38 +52,38 @@
 
 ### ⚡ THE CHRONICLE
 
-**Saturday, Dec 5 2026 · Day 339 of 365**
+**Sunday, Dec 6 2026 · Day 340 of 365**
 
 ---
 
 📅 **Year in Progress**
 
-`████████████████████████░░` **92.9%** — *26 days remaining*
+`████████████████████████░░` **93.2%** — *25 days remaining*
 
 ---
 
-🌌 **Constellation #339**
+🌌 **Constellation #340**
 
 ```
- ★   ✺                         ★ ✺            
-                      ∗     ✦ ∗               
-   ✧         ✸                             ✧  
-            ⋆   ⋆                     ·     · 
+           ✺                   ★           ✺  
+                              ✦ ✦             
+     ✧           ✧                           ✸
+·                                     ⋆   ⋆ · 
 ```
 
 ---
 
-🎨 **Color of the Day · `#50E68E` · Emerald**
+🎨 **Color of the Day · `#BD223C` · Coral**
 
-[![color swatch](https://img.shields.io/badge/Emerald-50E68E?style=for-the-badge&color=50E68E&labelColor=50E68E)](https://www.color-hex.com/color/50E68E)
+[![color swatch](https://img.shields.io/badge/Coral-BD223C?style=for-the-badge&color=BD223C&labelColor=BD223C)](https://www.color-hex.com/color/BD223C)
 
 ---
 
 💬 **Daily Wisdom**
 
-*"Debugging is twice as hard as writing the code in the first place. Therefore, if you write the code as cleverly as possible, you are, by definition, not smart enough to debug it."*
+*"There are only two hard things in Computer Science: cache invalidation and naming things."*
 
-— **Brian W. Kernighan**
+— **Phil Karlton**
 
 ---
 
@@ -106,38 +106,38 @@
 
 ### ⚡ THE CHRONICLE
 
-**Saturday, Dec 5 2026 · Day 339 of 365**
+**Sunday, Dec 6 2026 · Day 340 of 365**
 
 ---
 
 📅 **Year in Progress**
 
-`████████████████████████░░` **92.9%** — *26 days remaining*
+`████████████████████████░░` **93.2%** — *25 days remaining*
 
 ---
 
-🌌 **Constellation #339**
+🌌 **Constellation #340**
 
 ```
- ★   ✺                         ★ ✺            
-                      ∗     ✦ ∗               
-   ✧         ✸                             ✧  
-            ⋆   ⋆                     ·     · 
+           ✺                   ★           ✺  
+                              ✦ ✦             
+     ✧           ✧                           ✸
+·                                     ⋆   ⋆ · 
 ```
 
 ---
 
-🎨 **Color of the Day · `#50E68E` · Emerald**
+🎨 **Color of the Day · `#BD223C` · Coral**
 
-[![color swatch](https://img.shields.io/badge/Emerald-50E68E?style=for-the-badge&color=50E68E&labelColor=50E68E)](https://www.color-hex.com/color/50E68E)
+[![color swatch](https://img.shields.io/badge/Coral-BD223C?style=for-the-badge&color=BD223C&labelColor=BD223C)](https://www.color-hex.com/color/BD223C)
 
 ---
 
 💬 **Daily Wisdom**
 
-*"Debugging is twice as hard as writing the code in the first place. Therefore, if you write the code as cleverly as possible, you are, by definition, not smart enough to debug it."*
+*"There are only two hard things in Computer Science: cache invalidation and naming things."*
 
-— **Brian W. Kernighan**
+— **Phil Karlton**
 
 ---
 
