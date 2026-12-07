@@ -52,44 +52,44 @@
 
 ### ⚡ THE CHRONICLE
 
-**Sunday, Dec 6 2026 · Day 340 of 365**
+**Monday, Dec 7 2026 · Day 341 of 365**
 
 ---
 
 📅 **Year in Progress**
 
-`████████████████████████░░` **93.2%** — *25 days remaining*
+`████████████████████████░░` **93.4%** — *24 days remaining*
 
 ---
 
-🌌 **Constellation #340**
+🌌 **Constellation #341**
 
 ```
-           ✺                   ★           ✺  
-                              ✦ ✦             
-     ✧           ✧                           ✸
-·                                     ⋆   ⋆ · 
+       ★   ★               ✺           ✺      
+    ✦   ∗   ∗                                 
+                     ✸     ✸   ✧             ✧
+    ⋆       ·               ⋆     ·           
 ```
 
 ---
 
-🎨 **Color of the Day · `#BD223C` · Coral**
+🎨 **Color of the Day · `#7832C2` · Violet**
 
-[![color swatch](https://img.shields.io/badge/Coral-BD223C?style=for-the-badge&color=BD223C&labelColor=BD223C)](https://www.color-hex.com/color/BD223C)
+[![color swatch](https://img.shields.io/badge/Violet-7832C2?style=for-the-badge&color=7832C2&labelColor=7832C2)](https://www.color-hex.com/color/7832C2)
 
 ---
 
 💬 **Daily Wisdom**
 
-*"There are only two hard things in Computer Science: cache invalidation and naming things."*
+*"Always code as if the person who ends up maintaining your code will be a violent psychopath who knows where you live."*
 
-— **Phil Karlton**
+— **John F. Woods**
 
 ---
 
-💡 **Tip of the Week · Week 49**
+💡 **Tip of the Week · Week 50**
 
-**Know Your DNS** — TTL, record types (A, CNAME, MX, TXT, SRV), propagation delays. DNS is implicated in a surprising percentage of production incidents.
+**Separate Error Handling** — Handle errors in distinct blocks, not interleaved with the happy path. Mixed code is how simple logic becomes unreadable.
 
 ---
 
@@ -106,44 +106,44 @@
 
 ### ⚡ THE CHRONICLE
 
-**Sunday, Dec 6 2026 · Day 340 of 365**
+**Monday, Dec 7 2026 · Day 341 of 365**
 
 ---
 
 📅 **Year in Progress**
 
-`████████████████████████░░` **93.2%** — *25 days remaining*
+`████████████████████████░░` **93.4%** — *24 days remaining*
 
 ---
 
-🌌 **Constellation #340**
+🌌 **Constellation #341**
 
 ```
-           ✺                   ★           ✺  
-                              ✦ ✦             
-     ✧           ✧                           ✸
-·                                     ⋆   ⋆ · 
+       ★   ★               ✺           ✺      
+    ✦   ∗   ∗                                 
+                     ✸     ✸   ✧             ✧
+    ⋆       ·               ⋆     ·           
 ```
 
 ---
 
-🎨 **Color of the Day · `#BD223C` · Coral**
+🎨 **Color of the Day · `#7832C2` · Violet**
 
-[![color swatch](https://img.shields.io/badge/Coral-BD223C?style=for-the-badge&color=BD223C&labelColor=BD223C)](https://www.color-hex.com/color/BD223C)
+[![color swatch](https://img.shields.io/badge/Violet-7832C2?style=for-the-badge&color=7832C2&labelColor=7832C2)](https://www.color-hex.com/color/7832C2)
 
 ---
 
 💬 **Daily Wisdom**
 
-*"There are only two hard things in Computer Science: cache invalidation and naming things."*
+*"Always code as if the person who ends up maintaining your code will be a violent psychopath who knows where you live."*
 
-— **Phil Karlton**
+— **John F. Woods**
 
 ---
 
-💡 **Tip of the Week · Week 49**
+💡 **Tip of the Week · Week 50**
 
-**Know Your DNS** — TTL, record types (A, CNAME, MX, TXT, SRV), propagation delays. DNS is implicated in a surprising percentage of production incidents.
+**Separate Error Handling** — Handle errors in distinct blocks, not interleaved with the happy path. Mixed code is how simple logic becomes unreadable.
 
 ---
 
