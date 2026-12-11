@@ -52,38 +52,38 @@
 
 ### ⚡ THE CHRONICLE
 
-**Thursday, Dec 10 2026 · Day 344 of 365**
+**Friday, Dec 11 2026 · Day 345 of 365**
 
 ---
 
 📅 **Year in Progress**
 
-`█████████████████████████░` **94.2%** — *21 days remaining*
+`█████████████████████████░` **94.5%** — *20 days remaining*
 
 ---
 
-🌌 **Constellation #344**
+🌌 **Constellation #345**
 
 ```
-                           ✺     ✺         ★  
-      ∗                           ∗   ✦       
- ✸                     ✧             ✸        
-·                             ⋆               
+       ★           ✺ ✺                        
+  ∗                             ✦         ✦   
+         ✧         ✸     ✧                    
+    ·   ·   ⋆         ⋆                       
 ```
 
 ---
 
-🎨 **Color of the Day · `#762CC9` · Violet**
+🎨 **Color of the Day · `#E3630E` · Vermilion**
 
-[![color swatch](https://img.shields.io/badge/Violet-762CC9?style=for-the-badge&color=762CC9&labelColor=762CC9)](https://www.color-hex.com/color/762CC9)
+[![color swatch](https://img.shields.io/badge/Vermilion-E3630E?style=for-the-badge&color=E3630E&labelColor=E3630E)](https://www.color-hex.com/color/E3630E)
 
 ---
 
 💬 **Daily Wisdom**
 
-*"Clean code always looks like it was written by someone who cares."*
+*"No one in the brief history of computing has ever written a piece of perfect software."*
 
-— **Robert C. Martin**
+— **Andy Hunt**
 
 ---
 
@@ -106,38 +106,38 @@
 
 ### ⚡ THE CHRONICLE
 
-**Thursday, Dec 10 2026 · Day 344 of 365**
+**Friday, Dec 11 2026 · Day 345 of 365**
 
 ---
 
 📅 **Year in Progress**
 
-`█████████████████████████░` **94.2%** — *21 days remaining*
+`█████████████████████████░` **94.5%** — *20 days remaining*
 
 ---
 
-🌌 **Constellation #344**
+🌌 **Constellation #345**
 
 ```
-                           ✺     ✺         ★  
-      ∗                           ∗   ✦       
- ✸                     ✧             ✸        
-·                             ⋆               
+       ★           ✺ ✺                        
+  ∗                             ✦         ✦   
+         ✧         ✸     ✧                    
+    ·   ·   ⋆         ⋆                       
 ```
 
 ---
 
-🎨 **Color of the Day · `#762CC9` · Violet**
+🎨 **Color of the Day · `#E3630E` · Vermilion**
 
-[![color swatch](https://img.shields.io/badge/Violet-762CC9?style=for-the-badge&color=762CC9&labelColor=762CC9)](https://www.color-hex.com/color/762CC9)
+[![color swatch](https://img.shields.io/badge/Vermilion-E3630E?style=for-the-badge&color=E3630E&labelColor=E3630E)](https://www.color-hex.com/color/E3630E)
 
 ---
 
 💬 **Daily Wisdom**
 
-*"Clean code always looks like it was written by someone who cares."*
+*"No one in the brief history of computing has ever written a piece of perfect software."*
 
-— **Robert C. Martin**
+— **Andy Hunt**
 
 ---
 
