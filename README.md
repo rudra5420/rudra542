@@ -52,38 +52,38 @@
 
 ### ⚡ THE CHRONICLE
 
-**Friday, Dec 11 2026 · Day 345 of 365**
+**Saturday, Dec 12 2026 · Day 346 of 365**
 
 ---
 
 📅 **Year in Progress**
 
-`█████████████████████████░` **94.5%** — *20 days remaining*
+`█████████████████████████░` **94.8%** — *19 days remaining*
 
 ---
 
-🌌 **Constellation #345**
+🌌 **Constellation #346**
 
 ```
-       ★           ✺ ✺                        
-  ∗                             ✦         ✦   
-         ✧         ✸     ✧                    
-    ·   ·   ⋆         ⋆                       
+           ★ ✺         ★                     ✺
+            ∗                   ✦       ∗     
+                   ✸       ✸     ✧   ✧        
+      ·             ⋆     ⋆               ·   
 ```
 
 ---
 
-🎨 **Color of the Day · `#E3630E` · Vermilion**
+🎨 **Color of the Day · `#3819D4` · Indigo**
 
-[![color swatch](https://img.shields.io/badge/Vermilion-E3630E?style=for-the-badge&color=E3630E&labelColor=E3630E)](https://www.color-hex.com/color/E3630E)
+[![color swatch](https://img.shields.io/badge/Indigo-3819D4?style=for-the-badge&color=3819D4&labelColor=3819D4)](https://www.color-hex.com/color/3819D4)
 
 ---
 
 💬 **Daily Wisdom**
 
-*"No one in the brief history of computing has ever written a piece of perfect software."*
+*"Truth can only be found in one place: the code."*
 
-— **Andy Hunt**
+— **Robert C. Martin**
 
 ---
 
@@ -106,38 +106,38 @@
 
 ### ⚡ THE CHRONICLE
 
-**Friday, Dec 11 2026 · Day 345 of 365**
+**Saturday, Dec 12 2026 · Day 346 of 365**
 
 ---
 
 📅 **Year in Progress**
 
-`█████████████████████████░` **94.5%** — *20 days remaining*
+`█████████████████████████░` **94.8%** — *19 days remaining*
 
 ---
 
-🌌 **Constellation #345**
+🌌 **Constellation #346**
 
 ```
-       ★           ✺ ✺                        
-  ∗                             ✦         ✦   
-         ✧         ✸     ✧                    
-    ·   ·   ⋆         ⋆                       
+           ★ ✺         ★                     ✺
+            ∗                   ✦       ∗     
+                   ✸       ✸     ✧   ✧        
+      ·             ⋆     ⋆               ·   
 ```
 
 ---
 
-🎨 **Color of the Day · `#E3630E` · Vermilion**
+🎨 **Color of the Day · `#3819D4` · Indigo**
 
-[![color swatch](https://img.shields.io/badge/Vermilion-E3630E?style=for-the-badge&color=E3630E&labelColor=E3630E)](https://www.color-hex.com/color/E3630E)
+[![color swatch](https://img.shields.io/badge/Indigo-3819D4?style=for-the-badge&color=3819D4&labelColor=3819D4)](https://www.color-hex.com/color/3819D4)
 
 ---
 
 💬 **Daily Wisdom**
 
-*"No one in the brief history of computing has ever written a piece of perfect software."*
+*"Truth can only be found in one place: the code."*
 
-— **Andy Hunt**
+— **Robert C. Martin**
 
 ---
 
