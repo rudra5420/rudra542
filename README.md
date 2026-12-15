@@ -52,38 +52,38 @@
 
 ### ⚡ THE CHRONICLE
 
-**Monday, Dec 14 2026 · Day 348 of 365**
+**Tuesday, Dec 15 2026 · Day 349 of 365**
 
 ---
 
 📅 **Year in Progress**
 
-`█████████████████████████░` **95.3%** — *17 days remaining*
+`█████████████████████████░` **95.6%** — *16 days remaining*
 
 ---
 
-🌌 **Constellation #348**
+🌌 **Constellation #349**
 
 ```
-   ✺     ✺       ★                       ★    
-    ∗         ✦               ✦               
-                               ✸           ✧ ✧
-·   ⋆                             ⋆ ·         
+     ★   ✺                               ★   ✺
+                ∗                 ✦   ∗       
+           ✸                   ✧ ✧            
+    ·                 ⋆   ·           ⋆       
 ```
 
 ---
 
-🎨 **Color of the Day · `#20C953` · Emerald**
+🎨 **Color of the Day · `#D415E6` · Amethyst**
 
-[![color swatch](https://img.shields.io/badge/Emerald-20C953?style=for-the-badge&color=20C953&labelColor=20C953)](https://www.color-hex.com/color/20C953)
+[![color swatch](https://img.shields.io/badge/Amethyst-D415E6?style=for-the-badge&color=D415E6&labelColor=D415E6)](https://www.color-hex.com/color/D415E6)
 
 ---
 
 💬 **Daily Wisdom**
 
-*"The best programmers are not marginally better than merely good ones. They are an order of magnitude better."*
+*"Simplicity does not precede complexity, but follows it."*
 
-— **Randall E. Stross**
+— **Alan Perlis**
 
 ---
 
@@ -106,38 +106,38 @@
 
 ### ⚡ THE CHRONICLE
 
-**Monday, Dec 14 2026 · Day 348 of 365**
+**Tuesday, Dec 15 2026 · Day 349 of 365**
 
 ---
 
 📅 **Year in Progress**
 
-`█████████████████████████░` **95.3%** — *17 days remaining*
+`█████████████████████████░` **95.6%** — *16 days remaining*
 
 ---
 
-🌌 **Constellation #348**
+🌌 **Constellation #349**
 
 ```
-   ✺     ✺       ★                       ★    
-    ∗         ✦               ✦               
-                               ✸           ✧ ✧
-·   ⋆                             ⋆ ·         
+     ★   ✺                               ★   ✺
+                ∗                 ✦   ∗       
+           ✸                   ✧ ✧            
+    ·                 ⋆   ·           ⋆       
 ```
 
 ---
 
-🎨 **Color of the Day · `#20C953` · Emerald**
+🎨 **Color of the Day · `#D415E6` · Amethyst**
 
-[![color swatch](https://img.shields.io/badge/Emerald-20C953?style=for-the-badge&color=20C953&labelColor=20C953)](https://www.color-hex.com/color/20C953)
+[![color swatch](https://img.shields.io/badge/Amethyst-D415E6?style=for-the-badge&color=D415E6&labelColor=D415E6)](https://www.color-hex.com/color/D415E6)
 
 ---
 
 💬 **Daily Wisdom**
 
-*"The best programmers are not marginally better than merely good ones. They are an order of magnitude better."*
+*"Simplicity does not precede complexity, but follows it."*
 
-— **Randall E. Stross**
+— **Alan Perlis**
 
 ---
 
