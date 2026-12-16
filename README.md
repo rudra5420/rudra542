@@ -52,38 +52,38 @@
 
 ### ⚡ THE CHRONICLE
 
-**Tuesday, Dec 15 2026 · Day 349 of 365**
+**Wednesday, Dec 16 2026 · Day 350 of 365**
 
 ---
 
 📅 **Year in Progress**
 
-`█████████████████████████░` **95.6%** — *16 days remaining*
+`█████████████████████████░` **95.9%** — *15 days remaining*
 
 ---
 
-🌌 **Constellation #349**
+🌌 **Constellation #350**
 
 ```
-     ★   ✺                               ★   ✺
-                ∗                 ✦   ∗       
-           ✸                   ✧ ✧            
-    ·                 ⋆   ·           ⋆       
+ ★       ✺         ★                          
+✦           ∗                   ∗             
+             ✧   ✸                     ✸   ✧  
+  ⋆   ·                             ⋆   ·     
 ```
 
 ---
 
-🎨 **Color of the Day · `#D415E6` · Amethyst**
+🎨 **Color of the Day · `#4197D1` · Sky Blue**
 
-[![color swatch](https://img.shields.io/badge/Amethyst-D415E6?style=for-the-badge&color=D415E6&labelColor=D415E6)](https://www.color-hex.com/color/D415E6)
+[![color swatch](https://img.shields.io/badge/Sky_Blue-4197D1?style=for-the-badge&color=4197D1&labelColor=4197D1)](https://www.color-hex.com/color/4197D1)
 
 ---
 
 💬 **Daily Wisdom**
 
-*"Simplicity does not precede complexity, but follows it."*
+*"Every great developer got there by solving problems they were unqualified to solve — until they did."*
 
-— **Alan Perlis**
+— **Patrick McKenzie**
 
 ---
 
@@ -106,38 +106,38 @@
 
 ### ⚡ THE CHRONICLE
 
-**Tuesday, Dec 15 2026 · Day 349 of 365**
+**Wednesday, Dec 16 2026 · Day 350 of 365**
 
 ---
 
 📅 **Year in Progress**
 
-`█████████████████████████░` **95.6%** — *16 days remaining*
+`█████████████████████████░` **95.9%** — *15 days remaining*
 
 ---
 
-🌌 **Constellation #349**
+🌌 **Constellation #350**
 
 ```
-     ★   ✺                               ★   ✺
-                ∗                 ✦   ∗       
-           ✸                   ✧ ✧            
-    ·                 ⋆   ·           ⋆       
+ ★       ✺         ★                          
+✦           ∗                   ∗             
+             ✧   ✸                     ✸   ✧  
+  ⋆   ·                             ⋆   ·     
 ```
 
 ---
 
-🎨 **Color of the Day · `#D415E6` · Amethyst**
+🎨 **Color of the Day · `#4197D1` · Sky Blue**
 
-[![color swatch](https://img.shields.io/badge/Amethyst-D415E6?style=for-the-badge&color=D415E6&labelColor=D415E6)](https://www.color-hex.com/color/D415E6)
+[![color swatch](https://img.shields.io/badge/Sky_Blue-4197D1?style=for-the-badge&color=4197D1&labelColor=4197D1)](https://www.color-hex.com/color/4197D1)
 
 ---
 
 💬 **Daily Wisdom**
 
-*"Simplicity does not precede complexity, but follows it."*
+*"Every great developer got there by solving problems they were unqualified to solve — until they did."*
 
-— **Alan Perlis**
+— **Patrick McKenzie**
 
 ---
 
