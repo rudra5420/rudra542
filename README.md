@@ -52,38 +52,38 @@
 
 ### ⚡ THE CHRONICLE
 
-**Friday, Dec 18 2026 · Day 352 of 365**
+**Saturday, Dec 19 2026 · Day 353 of 365**
 
 ---
 
 📅 **Year in Progress**
 
-`█████████████████████████░` **96.4%** — *13 days remaining*
+`█████████████████████████░` **96.7%** — *12 days remaining*
 
 ---
 
-🌌 **Constellation #352**
+🌌 **Constellation #353**
 
 ```
-   ★                             ✺         ★  
-                              ∗       ✦       
-           ✧       ✧             ✸            
-    ⋆   ·         ⋆                   ·       
+   ✺     ★                     ★              
+          ✦               ∗             ∗     
+                     ✧     ✸           ✸ ✧    
+                ·       ⋆               ·     
 ```
 
 ---
 
-🎨 **Color of the Day · `#3FD17E` · Emerald**
+🎨 **Color of the Day · `#87D638` · Forest**
 
-[![color swatch](https://img.shields.io/badge/Emerald-3FD17E?style=for-the-badge&color=3FD17E&labelColor=3FD17E)](https://www.color-hex.com/color/3FD17E)
+[![color swatch](https://img.shields.io/badge/Forest-87D638?style=for-the-badge&color=87D638&labelColor=87D638)](https://www.color-hex.com/color/87D638)
 
 ---
 
 💬 **Daily Wisdom**
 
-*"Good code is its own best documentation."*
+*"Beware of bugs in the above code; I have only proved it correct, not tried it."*
 
-— **Steve McConnell**
+— **Donald Knuth**
 
 ---
 
@@ -106,38 +106,38 @@
 
 ### ⚡ THE CHRONICLE
 
-**Friday, Dec 18 2026 · Day 352 of 365**
+**Saturday, Dec 19 2026 · Day 353 of 365**
 
 ---
 
 📅 **Year in Progress**
 
-`█████████████████████████░` **96.4%** — *13 days remaining*
+`█████████████████████████░` **96.7%** — *12 days remaining*
 
 ---
 
-🌌 **Constellation #352**
+🌌 **Constellation #353**
 
 ```
-   ★                             ✺         ★  
-                              ∗       ✦       
-           ✧       ✧             ✸            
-    ⋆   ·         ⋆                   ·       
+   ✺     ★                     ★              
+          ✦               ∗             ∗     
+                     ✧     ✸           ✸ ✧    
+                ·       ⋆               ·     
 ```
 
 ---
 
-🎨 **Color of the Day · `#3FD17E` · Emerald**
+🎨 **Color of the Day · `#87D638` · Forest**
 
-[![color swatch](https://img.shields.io/badge/Emerald-3FD17E?style=for-the-badge&color=3FD17E&labelColor=3FD17E)](https://www.color-hex.com/color/3FD17E)
+[![color swatch](https://img.shields.io/badge/Forest-87D638?style=for-the-badge&color=87D638&labelColor=87D638)](https://www.color-hex.com/color/87D638)
 
 ---
 
 💬 **Daily Wisdom**
 
-*"Good code is its own best documentation."*
+*"Beware of bugs in the above code; I have only proved it correct, not tried it."*
 
-— **Steve McConnell**
+— **Donald Knuth**
 
 ---
 
