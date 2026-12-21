@@ -52,44 +52,44 @@
 
 ### ⚡ THE CHRONICLE
 
-**Sunday, Dec 20 2026 · Day 354 of 365**
+**Monday, Dec 21 2026 · Day 355 of 365**
 
 ---
 
 📅 **Year in Progress**
 
-`█████████████████████████░` **97.0%** — *11 days remaining*
+`█████████████████████████░` **97.3%** — *10 days remaining*
 
 ---
 
-🌌 **Constellation #354**
+🌌 **Constellation #355**
 
 ```
-                   ✺     ✺         ★     ★   ✺
-          ∗       ✦             ✦     ∗       
- ✸             ✧       ✸         ✧            
-            ·               ·       ⋆         
+   ✺     ✺               ★                    
+                                ∗   ✦     ∗   
+                 ✧     ✸ ✸                    
+  ·                 ⋆ ⋆                       
 ```
 
 ---
 
-🎨 **Color of the Day · `#38EBE2` · Teal**
+🎨 **Color of the Day · `#DE1B21` · Coral**
 
-[![color swatch](https://img.shields.io/badge/Teal-38EBE2?style=for-the-badge&color=38EBE2&labelColor=38EBE2)](https://www.color-hex.com/color/38EBE2)
+[![color swatch](https://img.shields.io/badge/Coral-DE1B21?style=for-the-badge&color=DE1B21&labelColor=DE1B21)](https://www.color-hex.com/color/DE1B21)
 
 ---
 
 💬 **Daily Wisdom**
 
-*"We should forget about small efficiencies: premature optimization is the root of all evil."*
+*"Sometimes it pays to stay in bed on Monday rather than spend the rest of the week debugging Monday's code."*
 
-— **Donald Knuth**
+— **Dan Salomon**
 
 ---
 
-💡 **Tip of the Week · Week 51**
+💡 **Tip of the Week · Week 52**
 
-**Structured Logging** — Log in JSON with consistent fields in production. Enables filtering, alerting, and correlation across services in aggregation tools.
+**Annual Reflection** — Review your commits, PRs, and projects from this year. What patterns emerge? What would you do differently? Reflection is how growth compounds.
 
 ---
 
@@ -106,44 +106,44 @@
 
 ### ⚡ THE CHRONICLE
 
-**Sunday, Dec 20 2026 · Day 354 of 365**
+**Monday, Dec 21 2026 · Day 355 of 365**
 
 ---
 
 📅 **Year in Progress**
 
-`█████████████████████████░` **97.0%** — *11 days remaining*
+`█████████████████████████░` **97.3%** — *10 days remaining*
 
 ---
 
-🌌 **Constellation #354**
+🌌 **Constellation #355**
 
 ```
-                   ✺     ✺         ★     ★   ✺
-          ∗       ✦             ✦     ∗       
- ✸             ✧       ✸         ✧            
-            ·               ·       ⋆         
+   ✺     ✺               ★                    
+                                ∗   ✦     ∗   
+                 ✧     ✸ ✸                    
+  ·                 ⋆ ⋆                       
 ```
 
 ---
 
-🎨 **Color of the Day · `#38EBE2` · Teal**
+🎨 **Color of the Day · `#DE1B21` · Coral**
 
-[![color swatch](https://img.shields.io/badge/Teal-38EBE2?style=for-the-badge&color=38EBE2&labelColor=38EBE2)](https://www.color-hex.com/color/38EBE2)
+[![color swatch](https://img.shields.io/badge/Coral-DE1B21?style=for-the-badge&color=DE1B21&labelColor=DE1B21)](https://www.color-hex.com/color/DE1B21)
 
 ---
 
 💬 **Daily Wisdom**
 
-*"We should forget about small efficiencies: premature optimization is the root of all evil."*
+*"Sometimes it pays to stay in bed on Monday rather than spend the rest of the week debugging Monday's code."*
 
-— **Donald Knuth**
+— **Dan Salomon**
 
 ---
 
-💡 **Tip of the Week · Week 51**
+💡 **Tip of the Week · Week 52**
 
-**Structured Logging** — Log in JSON with consistent fields in production. Enables filtering, alerting, and correlation across services in aggregation tools.
+**Annual Reflection** — Review your commits, PRs, and projects from this year. What patterns emerge? What would you do differently? Reflection is how growth compounds.
 
 ---
 
