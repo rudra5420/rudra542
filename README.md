@@ -52,38 +52,38 @@
 
 ### ⚡ THE CHRONICLE
 
-**Monday, Dec 21 2026 · Day 355 of 365**
+**Tuesday, Dec 22 2026 · Day 356 of 365**
 
 ---
 
 📅 **Year in Progress**
 
-`█████████████████████████░` **97.3%** — *10 days remaining*
+`█████████████████████████░` **97.5%** — *9 days remaining*
 
 ---
 
-🌌 **Constellation #355**
+🌌 **Constellation #356**
 
 ```
-   ✺     ✺               ★                    
-                                ∗   ✦     ∗   
-                 ✧     ✸ ✸                    
-  ·                 ⋆ ⋆                       
+     ★             ★           ✺           ✺  
+          ✦                     ∗         ∗   
+                       ✸     ✧   ✸            
+⋆                       ⋆                 ·   
 ```
 
 ---
 
-🎨 **Color of the Day · `#DE1B21` · Coral**
+🎨 **Color of the Day · `#66D130` · Forest**
 
-[![color swatch](https://img.shields.io/badge/Coral-DE1B21?style=for-the-badge&color=DE1B21&labelColor=DE1B21)](https://www.color-hex.com/color/DE1B21)
+[![color swatch](https://img.shields.io/badge/Forest-66D130?style=for-the-badge&color=66D130&labelColor=66D130)](https://www.color-hex.com/color/66D130)
 
 ---
 
 💬 **Daily Wisdom**
 
-*"Sometimes it pays to stay in bed on Monday rather than spend the rest of the week debugging Monday's code."*
+*"There are only two hard things in Computer Science: cache invalidation and naming things."*
 
-— **Dan Salomon**
+— **Phil Karlton**
 
 ---
 
@@ -106,38 +106,38 @@
 
 ### ⚡ THE CHRONICLE
 
-**Monday, Dec 21 2026 · Day 355 of 365**
+**Tuesday, Dec 22 2026 · Day 356 of 365**
 
 ---
 
 📅 **Year in Progress**
 
-`█████████████████████████░` **97.3%** — *10 days remaining*
+`█████████████████████████░` **97.5%** — *9 days remaining*
 
 ---
 
-🌌 **Constellation #355**
+🌌 **Constellation #356**
 
 ```
-   ✺     ✺               ★                    
-                                ∗   ✦     ∗   
-                 ✧     ✸ ✸                    
-  ·                 ⋆ ⋆                       
+     ★             ★           ✺           ✺  
+          ✦                     ∗         ∗   
+                       ✸     ✧   ✸            
+⋆                       ⋆                 ·   
 ```
 
 ---
 
-🎨 **Color of the Day · `#DE1B21` · Coral**
+🎨 **Color of the Day · `#66D130` · Forest**
 
-[![color swatch](https://img.shields.io/badge/Coral-DE1B21?style=for-the-badge&color=DE1B21&labelColor=DE1B21)](https://www.color-hex.com/color/DE1B21)
+[![color swatch](https://img.shields.io/badge/Forest-66D130?style=for-the-badge&color=66D130&labelColor=66D130)](https://www.color-hex.com/color/66D130)
 
 ---
 
 💬 **Daily Wisdom**
 
-*"Sometimes it pays to stay in bed on Monday rather than spend the rest of the week debugging Monday's code."*
+*"There are only two hard things in Computer Science: cache invalidation and naming things."*
 
-— **Dan Salomon**
+— **Phil Karlton**
 
 ---
 
