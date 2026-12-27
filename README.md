@@ -52,38 +52,38 @@
 
 ### ⚡ THE CHRONICLE
 
-**Saturday, Dec 26 2026 · Day 360 of 365**
+**Sunday, Dec 27 2026 · Day 361 of 365**
 
 ---
 
 📅 **Year in Progress**
 
-`██████████████████████████` **98.6%** — *5 days remaining*
+`██████████████████████████` **98.9%** — *4 days remaining*
 
 ---
 
-🌌 **Constellation #360**
+🌌 **Constellation #361**
 
 ```
-                             ✺     ✺   ★ ★    
-                    ✦     ∗             ∗ ✦   
-       ✧               ✸   ✧   ✸              
-  ⋆                             ⋆   ·         
+   ✺                           ✺       ★      
+      ✦     ∗     ∗                           
+             ✧                       ✸        
+                ⋆   ·             ⋆           
 ```
 
 ---
 
-🎨 **Color of the Day · `#3B87EB` · Sky Blue**
+🎨 **Color of the Day · `#D42A57` · Coral**
 
-[![color swatch](https://img.shields.io/badge/Sky_Blue-3B87EB?style=for-the-badge&color=3B87EB&labelColor=3B87EB)](https://www.color-hex.com/color/3B87EB)
+[![color swatch](https://img.shields.io/badge/Coral-D42A57?style=for-the-badge&color=D42A57&labelColor=D42A57)](https://www.color-hex.com/color/D42A57)
 
 ---
 
 💬 **Daily Wisdom**
 
-*"Beware of bugs in the above code; I have only proved it correct, not tried it."*
+*"First, solve the problem. Then, write the code."*
 
-— **Donald Knuth**
+— **John Johnson**
 
 ---
 
@@ -106,38 +106,38 @@
 
 ### ⚡ THE CHRONICLE
 
-**Saturday, Dec 26 2026 · Day 360 of 365**
+**Sunday, Dec 27 2026 · Day 361 of 365**
 
 ---
 
 📅 **Year in Progress**
 
-`██████████████████████████` **98.6%** — *5 days remaining*
+`██████████████████████████` **98.9%** — *4 days remaining*
 
 ---
 
-🌌 **Constellation #360**
+🌌 **Constellation #361**
 
 ```
-                             ✺     ✺   ★ ★    
-                    ✦     ∗             ∗ ✦   
-       ✧               ✸   ✧   ✸              
-  ⋆                             ⋆   ·         
+   ✺                           ✺       ★      
+      ✦     ∗     ∗                           
+             ✧                       ✸        
+                ⋆   ·             ⋆           
 ```
 
 ---
 
-🎨 **Color of the Day · `#3B87EB` · Sky Blue**
+🎨 **Color of the Day · `#D42A57` · Coral**
 
-[![color swatch](https://img.shields.io/badge/Sky_Blue-3B87EB?style=for-the-badge&color=3B87EB&labelColor=3B87EB)](https://www.color-hex.com/color/3B87EB)
+[![color swatch](https://img.shields.io/badge/Coral-D42A57?style=for-the-badge&color=D42A57&labelColor=D42A57)](https://www.color-hex.com/color/D42A57)
 
 ---
 
 💬 **Daily Wisdom**
 
-*"Beware of bugs in the above code; I have only proved it correct, not tried it."*
+*"First, solve the problem. Then, write the code."*
 
-— **Donald Knuth**
+— **John Johnson**
 
 ---
 
