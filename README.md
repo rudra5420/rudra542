@@ -52,44 +52,44 @@
 
 ### ⚡ THE CHRONICLE
 
-**Sunday, Dec 27 2026 · Day 361 of 365**
+**Monday, Dec 28 2026 · Day 362 of 365**
 
 ---
 
 📅 **Year in Progress**
 
-`██████████████████████████` **98.9%** — *4 days remaining*
+`██████████████████████████` **99.2%** — *3 days remaining*
 
 ---
 
-🌌 **Constellation #361**
+🌌 **Constellation #362**
 
 ```
-   ✺                           ✺       ★      
-      ✦     ∗     ∗                           
-             ✧                       ✸        
-                ⋆   ·             ⋆           
+           ★             ✺         ✺          
+                        ✦       ✦           ∗ 
+   ✧                     ✸               ✸    
+          ⋆                   ⋆         ·     
 ```
 
 ---
 
-🎨 **Color of the Day · `#D42A57` · Coral**
+🎨 **Color of the Day · `#EB3B28` · Crimson**
 
-[![color swatch](https://img.shields.io/badge/Coral-D42A57?style=for-the-badge&color=D42A57&labelColor=D42A57)](https://www.color-hex.com/color/D42A57)
+[![color swatch](https://img.shields.io/badge/Crimson-EB3B28?style=for-the-badge&color=EB3B28&labelColor=EB3B28)](https://www.color-hex.com/color/EB3B28)
 
 ---
 
 💬 **Daily Wisdom**
 
-*"First, solve the problem. Then, write the code."*
+*"Good judgment comes from experience, and experience comes from bad judgment."*
 
-— **John Johnson**
+— **Frederick P. Brooks**
 
 ---
 
-💡 **Tip of the Week · Week 52**
+💡 **Tip of the Week · Week 53**
 
-**Annual Reflection** — Review your commits, PRs, and projects from this year. What patterns emerge? What would you do differently? Reflection is how growth compounds.
+**Semantic Commits** — Use prefixes like `feat:`, `fix:`, `docs:`, `refactor:`, `test:`, `chore:`. Your git log becomes self-documenting and enables automated changelogs.
 
 ---
 
@@ -106,44 +106,44 @@
 
 ### ⚡ THE CHRONICLE
 
-**Sunday, Dec 27 2026 · Day 361 of 365**
+**Monday, Dec 28 2026 · Day 362 of 365**
 
 ---
 
 📅 **Year in Progress**
 
-`██████████████████████████` **98.9%** — *4 days remaining*
+`██████████████████████████` **99.2%** — *3 days remaining*
 
 ---
 
-🌌 **Constellation #361**
+🌌 **Constellation #362**
 
 ```
-   ✺                           ✺       ★      
-      ✦     ∗     ∗                           
-             ✧                       ✸        
-                ⋆   ·             ⋆           
+           ★             ✺         ✺          
+                        ✦       ✦           ∗ 
+   ✧                     ✸               ✸    
+          ⋆                   ⋆         ·     
 ```
 
 ---
 
-🎨 **Color of the Day · `#D42A57` · Coral**
+🎨 **Color of the Day · `#EB3B28` · Crimson**
 
-[![color swatch](https://img.shields.io/badge/Coral-D42A57?style=for-the-badge&color=D42A57&labelColor=D42A57)](https://www.color-hex.com/color/D42A57)
+[![color swatch](https://img.shields.io/badge/Crimson-EB3B28?style=for-the-badge&color=EB3B28&labelColor=EB3B28)](https://www.color-hex.com/color/EB3B28)
 
 ---
 
 💬 **Daily Wisdom**
 
-*"First, solve the problem. Then, write the code."*
+*"Good judgment comes from experience, and experience comes from bad judgment."*
 
-— **John Johnson**
+— **Frederick P. Brooks**
 
 ---
 
-💡 **Tip of the Week · Week 52**
+💡 **Tip of the Week · Week 53**
 
-**Annual Reflection** — Review your commits, PRs, and projects from this year. What patterns emerge? What would you do differently? Reflection is how growth compounds.
+**Semantic Commits** — Use prefixes like `feat:`, `fix:`, `docs:`, `refactor:`, `test:`, `chore:`. Your git log becomes self-documenting and enables automated changelogs.
 
 ---
 
