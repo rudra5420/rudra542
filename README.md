@@ -52,38 +52,38 @@
 
 ### ⚡ THE CHRONICLE
 
-**Thursday, Dec 31 2026 · Day 365 of 365**
+**Friday, Jan 1 2027 · Day 1 of 365**
 
 ---
 
 📅 **Year in Progress**
 
-`██████████████████████████` **100.0%** — *0 days remaining*
+`░░░░░░░░░░░░░░░░░░░░░░░░░░` **0.3%** — *364 days remaining*
 
 ---
 
-🌌 **Constellation #365**
+🌌 **Constellation #1**
 
 ```
-   ✺       ★           ✺         ★            
-  ∗                   ✦                       
-                             ✸     ✧         ✧
-·       ⋆                       ·         ⋆   
+           ★         ✺   ✺                    
+        ∗             ✦                       
+                   ✧     ✸                    
+  ⋆       ·   ⋆                               
 ```
 
 ---
 
-🎨 **Color of the Day · `#1FD40F` · Forest**
+🎨 **Color of the Day · `#CF257D` · Rose**
 
-[![color swatch](https://img.shields.io/badge/Forest-1FD40F?style=for-the-badge&color=1FD40F&labelColor=1FD40F)](https://www.color-hex.com/color/1FD40F)
+[![color swatch](https://img.shields.io/badge/Rose-CF257D?style=for-the-badge&color=CF257D&labelColor=CF257D)](https://www.color-hex.com/color/CF257D)
 
 ---
 
 💬 **Daily Wisdom**
 
-*"Before software can be reusable, it first has to be usable."*
+*"No one in the brief history of computing has ever written a piece of perfect software."*
 
-— **Ralph Johnson**
+— **Andy Hunt**
 
 ---
 
@@ -106,38 +106,38 @@
 
 ### ⚡ THE CHRONICLE
 
-**Thursday, Dec 31 2026 · Day 365 of 365**
+**Friday, Jan 1 2027 · Day 1 of 365**
 
 ---
 
 📅 **Year in Progress**
 
-`██████████████████████████` **100.0%** — *0 days remaining*
+`░░░░░░░░░░░░░░░░░░░░░░░░░░` **0.3%** — *364 days remaining*
 
 ---
 
-🌌 **Constellation #365**
+🌌 **Constellation #1**
 
 ```
-   ✺       ★           ✺         ★            
-  ∗                   ✦                       
-                             ✸     ✧         ✧
-·       ⋆                       ·         ⋆   
+           ★         ✺   ✺                    
+        ∗             ✦                       
+                   ✧     ✸                    
+  ⋆       ·   ⋆                               
 ```
 
 ---
 
-🎨 **Color of the Day · `#1FD40F` · Forest**
+🎨 **Color of the Day · `#CF257D` · Rose**
 
-[![color swatch](https://img.shields.io/badge/Forest-1FD40F?style=for-the-badge&color=1FD40F&labelColor=1FD40F)](https://www.color-hex.com/color/1FD40F)
+[![color swatch](https://img.shields.io/badge/Rose-CF257D?style=for-the-badge&color=CF257D&labelColor=CF257D)](https://www.color-hex.com/color/CF257D)
 
 ---
 
 💬 **Daily Wisdom**
 
-*"Before software can be reusable, it first has to be usable."*
+*"No one in the brief history of computing has ever written a piece of perfect software."*
 
-— **Ralph Johnson**
+— **Andy Hunt**
 
 ---
 
