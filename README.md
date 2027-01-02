@@ -52,38 +52,38 @@
 
 ### ⚡ THE CHRONICLE
 
-**Friday, Jan 1 2027 · Day 1 of 365**
+**Saturday, Jan 2 2027 · Day 2 of 365**
 
 ---
 
 📅 **Year in Progress**
 
-`░░░░░░░░░░░░░░░░░░░░░░░░░░` **0.3%** — *364 days remaining*
+`░░░░░░░░░░░░░░░░░░░░░░░░░░` **0.5%** — *363 days remaining*
 
 ---
 
-🌌 **Constellation #1**
+🌌 **Constellation #2**
 
 ```
-           ★         ✺   ✺                    
-        ∗             ✦                       
-                   ✧     ✸                    
-  ⋆       ·   ⋆                               
+       ✺                             ★     ✺  
+                              ∗       ✦ ✦     
+               ✸           ✸     ✧       ✧    
+                · ·         ⋆         ⋆       
 ```
 
 ---
 
-🎨 **Color of the Day · `#CF257D` · Rose**
+🎨 **Color of the Day · `#BD3C70` · Rose**
 
-[![color swatch](https://img.shields.io/badge/Rose-CF257D?style=for-the-badge&color=CF257D&labelColor=CF257D)](https://www.color-hex.com/color/CF257D)
+[![color swatch](https://img.shields.io/badge/Rose-BD3C70?style=for-the-badge&color=BD3C70&labelColor=BD3C70)](https://www.color-hex.com/color/BD3C70)
 
 ---
 
 💬 **Daily Wisdom**
 
-*"No one in the brief history of computing has ever written a piece of perfect software."*
+*"Talk is cheap. Show me the code."*
 
-— **Andy Hunt**
+— **Linus Torvalds**
 
 ---
 
@@ -106,38 +106,38 @@
 
 ### ⚡ THE CHRONICLE
 
-**Friday, Jan 1 2027 · Day 1 of 365**
+**Saturday, Jan 2 2027 · Day 2 of 365**
 
 ---
 
 📅 **Year in Progress**
 
-`░░░░░░░░░░░░░░░░░░░░░░░░░░` **0.3%** — *364 days remaining*
+`░░░░░░░░░░░░░░░░░░░░░░░░░░` **0.5%** — *363 days remaining*
 
 ---
 
-🌌 **Constellation #1**
+🌌 **Constellation #2**
 
 ```
-           ★         ✺   ✺                    
-        ∗             ✦                       
-                   ✧     ✸                    
-  ⋆       ·   ⋆                               
+       ✺                             ★     ✺  
+                              ∗       ✦ ✦     
+               ✸           ✸     ✧       ✧    
+                · ·         ⋆         ⋆       
 ```
 
 ---
 
-🎨 **Color of the Day · `#CF257D` · Rose**
+🎨 **Color of the Day · `#BD3C70` · Rose**
 
-[![color swatch](https://img.shields.io/badge/Rose-CF257D?style=for-the-badge&color=CF257D&labelColor=CF257D)](https://www.color-hex.com/color/CF257D)
+[![color swatch](https://img.shields.io/badge/Rose-BD3C70?style=for-the-badge&color=BD3C70&labelColor=BD3C70)](https://www.color-hex.com/color/BD3C70)
 
 ---
 
 💬 **Daily Wisdom**
 
-*"No one in the brief history of computing has ever written a piece of perfect software."*
+*"Talk is cheap. Show me the code."*
 
-— **Andy Hunt**
+— **Linus Torvalds**
 
 ---
 
